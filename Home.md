@@ -101,9 +101,6 @@ Use a FIX library like QuickFIX or pyfix to build and parse FIX messages.
 
 Automate test cases using Python or a testing framework like pytest.
 
-Let me know if you need help setting up a FIX testing environment or writing more test cases! 😊
-
-New chat
 
 
 
