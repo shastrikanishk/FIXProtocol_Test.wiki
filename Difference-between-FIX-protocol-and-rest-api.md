@@ -5,6 +5,10 @@ explain this difference between FIX protocol and rest api -                     
 
 The difference in **transport** between **FIX Protocol** and **REST APIs** is a key distinction that affects how they are used, implemented, and tested. Let’s break it down in detail:
 
+
+
+`**Transport layer consist of Socket and Header**`
+
 ---
 
 ### **1. FIX Protocol: TCP/IP or WebSockets**
